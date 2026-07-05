@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AuraScent🌸Perfume collection for men & women</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+<style>
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    background-color: rgb(200, 170, 228);
+}
+.navbar-brand{
+font-size: 40px;
+font-weight: bolder;
+font-family: 'Times New Roman', Times, serif;
+color: white;
+}
+.navbar-brand:hover{
+    color: white;
+}
+.nav-link{
+color:white;
+font-size: 20px;
+}
+.btn{
+    background-color:rgb(166, 166, 194);
+    color: white;
+}
+.btn:hover{
+    background-color:rgb(108, 108, 143);
+    color: white;
+    box-shadow:1px 1px 2px 1px black;
+}
+.para{
+    background-color: rgb(149, 149, 175);
+    margin-top: 10px;
+    font-family: sans-serif;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+}
+.carousel-item{
+    text-align:center;
+    position:relative;
+    height:700px;
+    overflow: hidden;
+}
+.carousel-item img{
+   height: 100%;
+    object-fit: cover;
+}
+.card img{
+  height: 250px;
+  object-fit: cover;
+}
+/* Auto Slide */
+.auto-slide {
+  width: 100%;
+  overflow: hidden;
+  background-color: rgb(0, 3, 1);
+  color: white;
+  height: 5vh;
+  display: flex;
+  align-items: center;
+  position: relative;
+  padding: 0 10px; 
+}
+
+.track {
+  display: flex;
+  white-space: nowrap;
+  animation: slide 12s linear infinite;
+  font-size: 16px;
+  gap: 60px;
+}
+
+@keyframes slide {
+  0% { transform: translateX(100%); }
+  100% { transform: translateX(-100%); }
+}
+
+@media (max-width: 768px) {
+  .track {
+    font-size: 14px;
+    gap: 40px; 
+    animation-duration: 15s; 
+  }
+}
+
+@media (max-width: 480px) {
+  .auto-slide {
+    height: 6vh; 
+  }
+  .track {
+    font-size: 12px;
+    gap: 30px; 
+    animation-duration: 18s; 
+  }
+}
+
+
+</style>
+
+
+</head>
+<body>
+  <div class="auto-slide">
+  <div class="track">
+    <p style="font-size: 12px;">✨Welcome to AuraScents,your ultimate destination for your favourite Scents🌸 </p><br>
+    <p style="font-size: 12px;">✨ ENJOY FREE DELIVERY ON ORDERS ABOVE RS 15,000 SHOPPING</p>
+
+    <!-- duplicated for smooth loop -->
+      <p style="font-size: 12px;">✨Welcome to AuraScents,your ultimate destination for your favourite Scents🌸 </p><br>
+    <p style="font-size: 12px;">✨ ENJOY FREE DELIVERY ON ORDERS ABOVE RS 15,000 SHOPPING</p>
+  </div>
+</div>
+  <!-- nav start -->
+    <nav class="navbar navbar-expand-lg" style="background-color:rgb(108, 108, 143)">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#">AuraScent🌸</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll" aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarScroll">
+            <ul class="navbar-nav me-auto my-2 my-lg-0 navbar-nav-scroll" style="--bs-scroll-height: 100px;">
+              <li class="nav-item">
+                <a class="nav-link " aria-current="page" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="aboutus.html">About us</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Collection
+                </a>
+                <ul class="dropdown-menu" style="background-color: rgb(185, 185, 214);font-weight: bold;">
+                  <li><a class="dropdown-item" href="#row">Men perfumes</a></li>
+                  <li><hr class="dropdown-divider"></li>
+                  <li><a class="dropdown-item" href="#row">Women perfumes</a></li>
+                  <li><hr class="dropdown-divider"></li>
+                  <li><a class="dropdown-item" href="#row">Unisex</a></li>
+                  <li><hr class="dropdown-divider"></li>
+                  <li><a class="dropdown-item" href="#row">Longlasting</a></li>
+
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link " aria-current="page" href="#Contact">Contact</a>
+              </li>
+            </ul>
+           <!-- Button trigger modal -->
+<button type="button" class="btn btn-primary position-relative p-3" data-bs-toggle="modal" data-bs-target="#exampleModal">
+ <i class="fa-solid fa-cart-arrow-down "></i>
+   <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" id="cartlen">
+    0
+    <span class="visually-hidden">unread messages</span>
+  </span>
+</button>
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Add to Cart</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+     <div class="modal-body" id="modal">               
+      </div>
+       <h4 class="px-3" id="price">Total Amount : 0</h4>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      
+      </div>
+    </div>
+  </div>
+</div>
+          </div>
+        </div>
+      </nav> 
+      <!-- nav end -->
+      
+      <p class="para">“Aura Scents — Where Essence Becomes Legend.”</p>
+       <!-- banner -->
+      <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="./image/PERFUME5.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="./image/banner3.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="./image/2d83faee550424c6345ec18ea5a86204.jpg" class="d-block w-100" alt="...">
+    </div>
+  </div>
+</div>
+      <!-- banner end -->
+       <div class="d-flex justify-content-center mt-5">
+        <h1 style="font-weight: 800;">Our Signature Perfume</h1>
+       </div>
+<!-- cards -->
+ <div class="container">
+  <div class="row d-flex justify-content-around" id="row">
+   
+  </div>
+ </div>
+<!-- card end -->
+<!-- footer start -->
+ <!-- Footer -->
+<footer style="background-color:#0b0a0a; color:white; padding:60px 20px; font-family:Arial, sans-serif;">
+    <div style="max-width:1200px; margin:0 auto; display:flex; flex-wrap:wrap; justify-content:space-between; gap:40px;">
+  
+      <!-- About / Brand -->
+      <div style="flex:1; min-width:220px;" id="Contact">
+        <h3 style="font-size:2.5rem; margin-bottom:15px; color:rgb(108, 108, 143);">AuraScent🌸</h3>
+        <p style="color:#e0c3fc; font-size:0.95rem; line-height:1.6;">
+          Discover luxury perfumes crafted for elegance and sophistication. Follow your signature scent with AuraScents.
+        </p>
+      </div>
+  
+      <!-- Quick Links -->
+      <div style="flex:1; min-width:150px;">
+        <h4 style="margin-bottom:15px; color:rgb(108, 108, 143); font-size:2.5rem;">Quick Links</h4>
+        <ul style="list-style:none; padding:0; font-size:0.95rem;">
+          <li><a href="index.html" style="color:#e0c3fc; text-decoration:none;">Home</a></li>
+          <li><a href="#" style="color:#e0c3fc; text-decoration:none;">Shop</a></li>
+          <li><a href="#row" style="color:#e0c3fc; text-decoration:none;">Collections</a></li>
+          <li><a href="aboutus.html" style="color:#e0c3fc; text-decoration:none;">About</a></li>
+          <li><a href="#contact" style="color:#e0c3fc; text-decoration:none;">Contact</a></li>
+        </ul>
+      </div>
+  
+      <!-- Contact Info -->
+      <div style="flex:1; min-width:220px;">
+        <h4 style="margin-bottom:15px; color:rgb(108, 108, 143); font-size:2.5rem;">Contact Us</h4>
+        <p style="font-size:0.95rem; line-height:1.6;">
+          📧 Email: <a href="mailto:info@aurascents.com" style="color:#e0c3fc; text-decoration:none;">info@aurascents.com</a><br>
+          📞 Phone: <a href="tel:+1234567890" style="color:#e0c3fc; text-decoration:none;">+1 234 567 890</a><br>
+          📍 Address: <span style="color:#e0c3fc; text-decoration:none;">123 Perfume Street, Aroma City, Country </span>
+        </p>
+      </div>
+  
+      <!-- Social Media -->
+      <div style="flex:1; min-width:150px;">
+        <h4 style="margin-bottom:15px; color:rgb(108, 108, 143); font-size:2.5rem;">Follow Us</h4>
+        <div style="display:flex; gap:15px; font-size:1.5rem;">
+          <a href="#" style="color:#e0c3fc; text-decoration:none;">🌐</a>
+          <a href="#" style="color: blue; text-decoration: none; font-weight:bold;">ⓕ</a>
+          <a href="#" style="color:red; text-decoration:none; font-weight:bold;">ⓟ</a>
+          <a href="#" style="color:#e0c3fc; text-decoration:none;">🐦</a>
+        </div>
+      </div>
+  
+    </div>
+  
+    <div style="text-align:center; margin-top:40px; font-size:0.85rem; color:#d8bafc;">
+      &copy; 2026 AuraScents. All Rights Reserved.
+    </div>
+  </footer>
+<!-- footer end -->
+
+
+
+<script>
+var perfume = [
+  {
+     id:1, 
+    name:"Divine Whisper",
+     price:7000,
+      image:"https://rivaj-uk.com/cdn/shop/files/whisper.jpg?v=1754486420"
+     },
+  {
+     id:2, 
+     name:"Rose Velvet", 
+     price:5500, 
+     image:"https://i.pinimg.com/1200x/ae/d8/72/aed87206c0f5912fac66e23cb15d0192.jpg"
+     },
+  { 
+    id:3, 
+    name:"Midnight Bloom", 
+    price:7200, 
+    image:"https://oudhshop.co.uk/wp-content/uploads/2024/07/m10645411027_1-scaled.jpg" 
+  },
+  { 
+    id:4, 
+    name:"Floral Muse", 
+    price:7000, 
+    image:"https://i.pinimg.com/736x/9f/b4/07/9fb4074c815c017983c91cded9e2cfdd.jpg"
+  },
+  {
+     id:5, 
+     name:"Miss Dior", 
+     price:12500, 
+     image:"https://i.pinimg.com/736x/ef/f8/f5/eff8f5b2807625725cae1354fe89fa38.jpg"
+     },
+  {
+     id:6, 
+     name:"Blossom Dream", 
+     price:6000, 
+     image:"https://i.pinimg.com/736x/c1/36/e9/c136e9217c3a79e4cb42dbfbd3ae5c78.jpg"
+     },
+  {
+     id:7, 
+     name:"Ralph Lauren", 
+     price:7500, 
+     image:"https://i.pinimg.com/736x/84/96/a3/8496a3ea18ffe8f16fbdb1694aece24e.jpg"
+     },
+  {
+     id:8, 
+     name:"Gucci", 
+     price:12000, 
+     image:"https://i.pinimg.com/736x/27/fc/50/27fc509fa5d7fbbd5052c24494decabb.jpg"
+     },
+  {
+     id:9, 
+     name:"Secret Reverie", 
+     price:6500, 
+     image:"https://i.pinimg.com/736x/be/52/6e/be526e956a5ad5800ce75ff8def2b646.jpg"
+     },
+  {
+     id:10, 
+     name:" Victoria's Secret", 
+     price:9900, 
+     image:"https://i.pinimg.com/1200x/c6/17/f5/c617f5f7b5eee45b32bac973f13381ef.jpg"
+     },
+  {
+     id:11, 
+     name:"Bella Vita", 
+     price:8000, 
+     image:"http://i.pinimg.com/736x/45/1f/7e/451f7e269c2a29d912108c54d8c889ec.jpg"
+     },
+  {
+     id:12, 
+     name:"Versace Eros", 
+     price:15000, 
+     image:"https://i.pinimg.com/736x/73/22/5f/73225f3dac506f61990aea434f834ef7.jpg"
+     }
+];
+
+let row = "";
+perfume.forEach(data => {
+  row += `
+    <div class="card my-5" style="width:18rem;">
+      <img src="${data.image}" class="card-img-top">
+      <div class="card-body">
+        <h5>${data.name}</h5>
+        <h5>Rs. ${data.price}</h5>
+        <a href="#" class="btn btn-primary" onclick="addtocart(${data.id})">Buy now</a>
+      </div>
+    </div>`;
+});
+document.getElementById("row").innerHTML = row;
+
+/* CART LOGIC */
+let cart = JSON.parse(localStorage.getItem("cartitem")) || [];
+update();
+render();
+
+function addtocart(id) {
+  let product = perfume.find(product => product.id === id);
+  let item = cart.find(item => item.id === id);
+
+  if (item) {
+    item.qty += 1;
+  } else {
+    cart.push({
+      id: product.id,
+      name: product.name,
+      price: product.price,
+      image: product.image,
+      qty: 1
+    });
+  }
+
+  localStorage.setItem("cartitem", JSON.stringify(cart));
+  update();
+  render();
+
+  alert(product.name + " added!");
+}
+
+function update() {
+  let totalQty = 0;
+  cart.forEach(item => totalQty += item.qty);
+  document.getElementById("cartlen").innerHTML = totalQty;
+}
+
+function render() {
+  let pro = "";
+  let total = 0;
+
+  cart.forEach((data, index) => {
+    total += data.price * data.qty;
+    pro += `
+      <div class="d-flex justify-content-between mb-2">
+        <p>${data.name} - Rs. ${data.price * data.qty}</p>
+        <div class="d-flex gap-2">
+          <button class="btn btn-success" onclick="changeQty(${index},1)">+</button>
+          <p>${data.qty}</p>
+          <button class="btn btn-danger" onclick="changeQty(${index},-1)">-</button>
+        </div>
+      </div>`;
+  });
+
+  document.getElementById("modal").innerHTML = pro;
+  document.getElementById("price").innerHTML = "Total Amount : Rs. " + total;
+}
+
+function changeQty(index, change) {
+  cart[index].qty += change;
+
+  if (cart[index].qty <= 0) {
+    cart.splice(index, 1);
+  }
+
+  localStorage.setItem("cartitem", JSON.stringify(cart));
+  update();
+  render();
+}
+</script>
+
+</body>
+</html>
